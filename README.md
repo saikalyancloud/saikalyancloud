@@ -3,7 +3,7 @@
 
 # 💫 About Me:
 ## 👋 Hi, I’m Sai
-Senior Cloud & Platform Engineer building large-scale Kubernetes platforms, AI-driven operational tooling, and highly reliable cloud infrastructure. I specialize in SRE, observability, GitOps, and automation across AWS, Kubernetes, and edge environments. Passionate about designing systems that scale to thousands of clusters while staying resilient, secure, and cost-efficient. I’m currently working on<br><br>Large-scale Kubernetes platform engineering (500+ multi-node clusters, 24K+ edge clusters)<br><br>AI-powered incident detection & intelligent observability<br><br>Airflow 3.x upgrades and GitOps-driven platform automation<br>
+Senior Cloud & Platform Engineer building large-scale Kubernetes platforms, AI-driven operational tooling, and highly reliable cloud infrastructure. I specialize in SRE, observability, GitOps, and automation across AWS, Kubernetes, and edge environments. Passionate about designing systems that scale to thousands of clusters while staying resilient, secure, and cost-efficient. I’m currently working on<br><br>Large-scale Kubernetes platform engineering (200+ multi-node clusters, 24K+ edge clusters)<br><br>AI-powered incident detection & intelligent observability<br><br>Airflow 3.x upgrades and GitOps-driven platform automation<br>
 ## 🤝 I’m looking to collaborate on
 Cloud-native platform engineering projects<br><br>OpenTelemetry / Observability ecosystems (LGTM stack)<br><br>AI agents for DevOps / SRE automation<br>
 ## 🛠 I’m looking for help with
